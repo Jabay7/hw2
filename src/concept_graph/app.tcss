@@ -1,0 +1,106 @@
+Screen {
+    layout: vertical;
+    scrollbar-size: 1 1;
+    scrollbar-color: $accent;
+    scrollbar-background: $panel-darken-1;
+    scrollbar-color-hover: $accent-lighten-1;
+    scrollbar-color-active: $accent-lighten-2;
+}
+
+#search-bar {
+    height: 3;
+    padding: 0 1;
+    background: $panel;
+}
+
+#search-input {
+    width: 1fr;
+}
+
+#main-area {
+    height: 1fr;
+    layout: horizontal;
+}
+
+#left-panel {
+    width: 22;
+    border: solid $primary-darken-2;
+    padding: 0;
+}
+
+#left-panel > Label {
+    background: $primary-darken-2;
+    width: 1fr;
+    padding: 0 1;
+    text-style: bold;
+}
+
+#concept-list {
+    height: 1fr;
+    overflow-y: auto;
+    scrollbar-size: 1 1;
+}
+
+#center-panel {
+    width: 1fr;
+    border: solid $primary-darken-2;
+    padding: 0;
+}
+
+#center-tabs {
+    height: 1fr;
+}
+
+TabPane {
+    padding: 0 1;
+    overflow-y: auto;
+}
+
+#content-md {
+    height: 1fr;
+    overflow-y: auto;
+    scrollbar-size: 1 1;
+}
+
+#details-md {
+    height: 1fr;
+    overflow-y: auto;
+    scrollbar-size: 1 1;
+}
+
+#right-panel {
+    width: 30;
+    border: solid $primary-darken-2;
+    padding: 0;
+}
+
+#right-panel > Label {
+    background: $primary-darken-2;
+    width: 1fr;
+    padding: 0 1;
+    text-style: bold;
+}
+
+#rel-list {
+    height: 1fr;
+    overflow-y: auto;
+    scrollbar-size: 1 1;
+}
+
+#status-bar {
+    height: 1;
+    background: $panel;
+    padding: 0 1;
+    color: $text-muted;
+}
+
+ListView > ListItem.--highlight {
+    background: $accent;
+    color: $text;
+}
+
+.section-header {
+    color: $text-muted;
+    padding: 0 1;
+    text-style: italic;
+}

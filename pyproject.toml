@@ -1,0 +1,23 @@
+[project]
+name = "concept-graph"
+version = "0.1.0"
+description = "A local concept graph browser"
+requires-python = ">=3.11"
+dependencies = [
+    "textual>=0.80.0",
+]
+
+[project.scripts]
+concept-graph = "concept_graph.app:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

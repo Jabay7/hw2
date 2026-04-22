@@ -1,0 +1,21 @@
+{"id": "algorithm", "label": "Algorithm", "description": "A step-by-step procedure for solving a problem or accomplishing a task."}
+{"id": "array", "label": "Array", "description": "A fixed-size sequential collection of elements of the same type stored in contiguous memory."}
+{"id": "binary-search", "label": "Binary Search", "description": "An efficient search algorithm that finds an element in a sorted array by repeatedly halving the search space."}
+{"id": "binary-tree", "label": "Binary Tree", "description": "A tree data structure where each node has at most two children, referred to as left and right."}
+{"id": "data-structure", "label": "Data Structure", "description": "A way of organizing and storing data so that it can be accessed and modified efficiently."}
+{"id": "dynamic-programming", "label": "Dynamic Programming", "description": "An algorithm design technique that solves complex problems by breaking them into overlapping subproblems and caching results."}
+{"id": "functional-programming", "label": "Functional Programming", "description": "A programming paradigm treating computation as the evaluation of mathematical functions, avoiding mutable state."}
+{"id": "graph", "label": "Graph", "description": "A data structure consisting of a set of nodes (vertices) connected by edges, used to model pairwise relationships."}
+{"id": "hash-table", "label": "Hash Table", "description": "A data structure that maps keys to values using a hash function for near-constant-time lookups."}
+{"id": "java", "label": "Java", "description": "A statically typed, object-oriented programming language designed for portability via the JVM."}
+{"id": "linked-list", "label": "Linked List", "description": "A linear data structure where elements are stored in nodes, each pointing to the next node."}
+{"id": "object-oriented-programming", "label": "Object-Oriented Programming", "description": "A programming paradigm organizing code around objects that bundle state (fields) and behavior (methods)."}
+{"id": "programming-language", "label": "Programming Language", "description": "A formal language comprising instructions used to produce various kinds of output and control computers."}
+{"id": "programming-paradigm", "label": "Programming Paradigm", "description": "A fundamental style or approach to programming that provides a framework for thinking about and structuring code."}
+{"id": "python", "label": "Python", "description": "A dynamically typed, high-level programming language known for its readability and broad standard library."}
+{"id": "recursion", "label": "Recursion", "description": "A technique where a function calls itself to solve smaller instances of the same problem."}
+{"id": "software", "label": "Software", "description": "A collection of programs, data, and instructions that tell a computer how to operate."}
+{"id": "sorting-algorithm", "label": "Sorting Algorithm", "description": "An algorithm that arranges elements of a list or array into a specific order, such as ascending or descending."}
+{"id": "stack", "label": "Stack", "description": "A linear data structure following LIFO (last-in, first-out) order, supporting push and pop operations."}
+{"id": "tree", "label": "Tree", "description": "A hierarchical data structure with a root node and subtrees of children, used to represent hierarchical relationships."}
+{"id": "type-system", "label": "Type System", "description": "A set of rules that assign types to constructs in a programming language to reduce bugs and enable tooling."}

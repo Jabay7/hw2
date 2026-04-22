@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv init *)",
+      "Bash(uv add *)",
+      "Bash(uv run *)",
+      "Bash(python -c \"from src.concept_graph.app import ConceptGraphApp\")",
+      "Bash(python -m src.concept_graph.app)",
+      "Bash(python main.py)",
+      "Bash(pip show *)",
+      "Bash(python -m pip show textual)",
+      "Bash(python -c ' *)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(uv sync *)",
+      "Bash(git -C C:/Users/Yousi/hw2 status)",
+      "Bash(git -C C:/Users/Yousi/hw2 log --oneline -5)",
+      "Bash(git *)"
+    ]
+  }
+}
